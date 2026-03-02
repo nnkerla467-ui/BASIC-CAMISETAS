@@ -1,0 +1,30 @@
+backend:
+  name: github
+  repo: tu-usuario/tu-repositorio # <-- RECUERDA CAMBIAR ESTO
+  branch: main
+
+media_folder: "imagenes"
+public_folder: "imagenes"
+
+collections:
+  # Colección para las 3 tarjetas de ofertas principales
+  - name: "promociones"
+    label: "Promociones Principales"
+    folder: "promociones"
+    create: true
+    fields:
+      - {label: "Título", name: "title", widget: "string"}
+      - {label: "Imagen", name: "image", widget: "image"}
+      - {label: "Descripción", name: "description", widget: "text"}
+      - {label: "Precio", name: "price", widget: "string"}
+
+  # Colección para el catálogo completo
+  - name: "productos"
+    label: "Catálogo de Productos"
+    folder: "productos"
+    create: true
+    fields:
+      - {label: "Nombre del Producto", name: "title", widget: "string"}
+      - {label: "Imagen", name: "image", widget: "image"}
+      - {label: "Categoría", name: "category", widget: "select", options: ["Camisetas Oversize", "Camisetas Slim", "Buzos Capota", "Buzos Redondo"]}
+      - {label: "Precio", name: "price", widget: "string"}

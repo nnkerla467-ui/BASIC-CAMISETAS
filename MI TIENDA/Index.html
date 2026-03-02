@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Camisetas - Catálogo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>BASIC CAMISETAS</h1>
+    </header>
+
+    <section class="hero">
+        <h2>Ofertas del Mes</h2>
+        <div class="promociones-container" id="promociones-lista">
+            <p>Cargando promociones...</p>
+        </div>
+    </section>
+
+    <section class="catalogo">
+        <h2>Catálogo Completo</h2>
+        <div class="catalogo-container" id="catalogo-lista">
+            <p>Cargando catálogo...</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Síguenos en nuestras redes:</p>
+        <div class="redes">
+            <a href="https://www.facebook.com/share/1AdB2qvBa3/" target="_blank">Facebook</a>
+            <a href="https://www.instagram.com/camisetas_basic?igsh=a2U1eTg1NnBwbTFx" target="_blank">Instagram</a>
+            <a href="https://www.tiktok.com/@basicamisetas?_r=1&_t=ZS-94MeSLRBMKi" target="_blank">TikTok</a>
+        </div>
+    </footer>
+
+    <script>
+        if (window.netlifyIdentity) {
+            window.netlifyIdentity.on("init", user => {
+                if (!user) {
+                    window.netlifyIdentity.on("login", () => {
+                        document.location.href = "/admin/";
+                    });
+                }
+            });
+        }
+    </script>
+</body>
+</html>
