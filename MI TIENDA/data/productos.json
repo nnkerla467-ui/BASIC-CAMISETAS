@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "title": "Camiseta Oversize Negra",
+      "image": "/imagenes/placeholder.jpg",
+      "category": "Camisetas Oversize",
+      "price": "$45.000"
+    },
+    {
+      "title": "Camiseta Oversize Blanca",
+      "image": "/imagenes/placeholder.jpg",
+      "category": "Camisetas Oversize",
+      "price": "$45.000"
+    },
+    {
+      "title": "Camiseta Slim Azul",
+      "image": "/imagenes/placeholder.jpg",
+      "category": "Camisetas Slim",
+      "price": "$35.000"
+    },
+    {
+      "title": "Camiseta Slim Gris",
+      "image": "/imagenes/placeholder.jpg",
+      "category": "Camisetas Slim",
+      "price": "$35.000"
+    },
+    {
+      "title": "Buzo Capota Negro",
+      "image": "/imagenes/placeholder.jpg",
+      "category": "Buzos Capota",
+      "price": "$75.000"
+    },
+    {
+      "title": "Buzo Redondo Gris",
+      "image": "/imagenes/placeholder.jpg",
+      "category": "Buzos Redondo",
+      "price": "$65.000"
+    }
+  ]
+}

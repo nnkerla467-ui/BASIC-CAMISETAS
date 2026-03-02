@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: tu-usuario/tu-repositorio # <-- RECUERDA CAMBIAR ESTO
+  repo: nnkerla467-ui/BASIC-CAMISETAS
   branch: main
 
 media_folder: "imagenes"

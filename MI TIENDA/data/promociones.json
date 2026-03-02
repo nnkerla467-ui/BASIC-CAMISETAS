@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "title": "Camiseta Oversize Negra",
+      "image": "/imagenes/placeholder.jpg",
+      "description": "Camiseta oversize premium en color negro. Tela 100% algodon.",
+      "price": "$45.000"
+    },
+    {
+      "title": "Buzo Capota Gris",
+      "image": "/imagenes/placeholder.jpg",
+      "description": "Buzo con capota en algodon perchado. Perfecto para el frio.",
+      "price": "$75.000"
+    },
+    {
+      "title": "Camiseta Slim Blanca",
+      "image": "/imagenes/placeholder.jpg",
+      "description": "Camiseta slim fit clasica en blanco. Corte ajustado y comodo.",
+      "price": "$35.000"
+    }
+  ]
+}
