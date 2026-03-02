@@ -1,0 +1,36 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "MI TIENDA/imagenes"
+public_folder: "/imagenes"
+
+collections:
+  - name: "datos"
+    label: "Datos del Sitio"
+    files:
+      - name: "promociones"
+        label: "Promociones Principales"
+        file: "MI TIENDA/data/promociones.json"
+        fields:
+          - name: "items"
+            label: "Promociones"
+            widget: "list"
+            fields:
+              - {label: "Titulo", name: "title", widget: "string"}
+              - {label: "Imagen", name: "image", widget: "image"}
+              - {label: "Descripcion", name: "description", widget: "text"}
+              - {label: "Precio", name: "price", widget: "string"}
+
+      - name: "productos"
+        label: "Catalogo de Productos"
+        file: "MI TIENDA/data/productos.json"
+        fields:
+          - name: "items"
+            label: "Productos"
+            widget: "list"
+            fields:
+              - {label: "Nombre del Producto", name: "title", widget: "string"}
+              - {label: "Imagen", name: "image", widget: "image"}
+              - {label: "Categoria", name: "category", widget: "select", options: ["Camisetas Oversize", "Camisetas Slim", "Buzos Capota", "Buzos Redondo"]}
+              - {label: "Precio", name: "price", widget: "string"}

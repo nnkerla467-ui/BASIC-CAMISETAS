@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Basic Camisetas - Catálogo</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Style.css">
     <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 </head>
 <body>
@@ -46,6 +46,52 @@
                 }
             });
         }
+
+        function crearTarjetaPromo(item) {
+            return '<div class="promo-card">' +
+                '<img src="' + item.image + '" alt="' + item.title + '">' +
+                '<h3>' + item.title + '</h3>' +
+                '<p>' + item.description + '</p>' +
+                '<span class="precio">' + item.price + '</span>' +
+                '<a class="btn-wsp" href="https://wa.me/TUNUMERO?text=Hola, me interesa: ' + item.title + '" target="_blank">Pedir por WhatsApp</a>' +
+                '</div>';
+        }
+
+        function crearTarjetaProducto(item) {
+            return '<div class="product-card">' +
+                '<img src="' + item.image + '" alt="' + item.title + '">' +
+                '<h3>' + item.title + '</h3>' +
+                '<p>' + item.category + '</p>' +
+                '<span class="precio">' + item.price + '</span>' +
+                '<a class="btn-wsp" href="https://wa.me/TUNUMERO?text=Hola, me interesa: ' + item.title + '" target="_blank">Pedir por WhatsApp</a>' +
+                '</div>';
+        }
+
+        fetch('/data/promociones.json')
+            .then(function(res) { return res.json(); })
+            .then(function(data) {
+                var html = '';
+                data.items.forEach(function(item) {
+                    html += crearTarjetaPromo(item);
+                });
+                document.getElementById('promociones-lista').innerHTML = html;
+            })
+            .catch(function() {
+                document.getElementById('promociones-lista').innerHTML = '<p>No hay promociones disponibles.</p>';
+            });
+
+        fetch('/data/productos.json')
+            .then(function(res) { return res.json(); })
+            .then(function(data) {
+                var html = '';
+                data.items.forEach(function(item) {
+                    html += crearTarjetaProducto(item);
+                });
+                document.getElementById('catalogo-lista').innerHTML = html;
+            })
+            .catch(function() {
+                document.getElementById('catalogo-lista').innerHTML = '<p>No hay productos disponibles.</p>';
+            });
     </script>
 </body>
 </html>
